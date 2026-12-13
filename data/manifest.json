@@ -240,7 +240,7 @@
    "layout": "grid",
    "columns": 2,
    "kicker": "Populated 3D Scenes",
-   "title": "Exploring Populated Scenes",
+   "title": "Exploring Generated Scenes",
    "description": "Each populated 3D scene is explored along several walks, shown together with the 360° view from the source camera and an oblique top view.",
    "items": [
     {
