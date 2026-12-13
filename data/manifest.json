@@ -1,0 +1,691 @@
+{
+ "_readme": "Central video manifest. Sections render in the order listed. Each section needs id, title and layout (showcase | grid | tabs | groups | prose). Items: src and poster are paths relative to the site root; width/height preserve the aspect ratio. Set \"hidden\": true to keep an item without showing it. Reorder items by moving them. Set \"enabled\": false to hide a whole section.",
+ "sections": [
+  {
+   "id": "highlights",
+   "nav": "Highlights",
+   "layout": "showcase",
+   "kicker": "Featured",
+   "title": "Featured Demonstrations",
+   "description": "Rendered videos of 3D scenes generated with PanoGrow.",
+   "items": [
+    {
+     "id": "garage-workshop",
+     "title": "Garage Workshop",
+     "src": "media/videos/variations/garage-workshop.mp4",
+     "poster": "media/posters/variations/garage-workshop.jpg",
+     "width": 1280,
+     "height": 720,
+     "duration": 36.0,
+     "tag": "Scene Variations"
+    },
+    {
+     "id": "blacksmith-forge",
+     "title": "Blacksmith Forge",
+     "src": "media/videos/populated/blacksmith-forge.mp4",
+     "poster": "media/posters/populated/blacksmith-forge.jpg",
+     "width": 1280,
+     "height": 720,
+     "duration": 15.0,
+     "tag": "Populated 3D Scene"
+    },
+    {
+     "id": "retro-seventies-living-room",
+     "title": "Retro Seventies Living Room",
+     "src": "media/videos/progressive/retro-seventies-living-room.mp4",
+     "poster": "media/posters/progressive/retro-seventies-living-room.jpg",
+     "width": 1280,
+     "height": 720,
+     "duration": 90.07,
+     "tag": "Progressive Scene Composition"
+    },
+    {
+     "id": "garden-patio",
+     "title": "Garden Patio",
+     "src": "media/videos/variations/garden-patio.mp4",
+     "poster": "media/posters/variations/garden-patio.jpg",
+     "width": 1280,
+     "height": 720,
+     "duration": 36.0,
+     "tag": "Scene Variations"
+    }
+   ]
+  },
+  {
+   "id": "gallery",
+   "nav": "Gallery",
+   "layout": "grid",
+   "columns": 3,
+   "kicker": "Gallery",
+   "title": "Generated Panoramic 3D Scenes",
+   "description": "Novel-view renderings of generated panoramic 3D scenes along randomly sampled camera trajectories.",
+   "items": [
+    {
+     "id": "alien-botanical-lab-trajectory-1",
+     "title": "Alien Botanical Lab",
+     "src": "media/videos/panoramic/alien-botanical-lab-trajectory-1.mp4",
+     "poster": "media/posters/panoramic/alien-botanical-lab-trajectory-1.jpg",
+     "width": 768,
+     "height": 512,
+     "duration": 8.0
+    },
+    {
+     "id": "aurora-ice-palace-trajectory-1",
+     "title": "Aurora Ice Palace",
+     "src": "media/videos/panoramic/aurora-ice-palace-trajectory-1.mp4",
+     "poster": "media/posters/panoramic/aurora-ice-palace-trajectory-1.jpg",
+     "width": 768,
+     "height": 512,
+     "duration": 8.0
+    },
+    {
+     "id": "bioluminescent-mushroom-library",
+     "title": "Bioluminescent Mushroom Library",
+     "src": "media/videos/panoramic/bioluminescent-mushroom-library.mp4",
+     "poster": "media/posters/panoramic/bioluminescent-mushroom-library.jpg",
+     "width": 768,
+     "height": 512,
+     "duration": 8.0
+    },
+    {
+     "id": "bubblegum-room",
+     "title": "Bubblegum Room",
+     "src": "media/videos/panoramic/bubblegum-room.mp4",
+     "poster": "media/posters/panoramic/bubblegum-room.jpg",
+     "width": 768,
+     "height": 512,
+     "duration": 8.0
+    },
+    {
+     "id": "celestial-archive-trajectory-1",
+     "title": "Celestial Archive",
+     "src": "media/videos/panoramic/celestial-archive-trajectory-1.mp4",
+     "poster": "media/posters/panoramic/celestial-archive-trajectory-1.jpg",
+     "width": 768,
+     "height": 512,
+     "duration": 8.0
+    },
+    {
+     "id": "frozen-library",
+     "title": "Frozen Library",
+     "src": "media/videos/panoramic/frozen-library.mp4",
+     "poster": "media/posters/panoramic/frozen-library.jpg",
+     "width": 768,
+     "height": 512,
+     "duration": 8.0
+    },
+    {
+     "id": "gothic-revival-mansion",
+     "title": "Gothic Revival Mansion",
+     "src": "media/videos/panoramic/gothic-revival-mansion.mp4",
+     "poster": "media/posters/panoramic/gothic-revival-mansion.jpg",
+     "width": 768,
+     "height": 512,
+     "duration": 8.0
+    },
+    {
+     "id": "japanese-garden-room",
+     "title": "Japanese Garden Room",
+     "src": "media/videos/panoramic/japanese-garden-room.mp4",
+     "poster": "media/posters/panoramic/japanese-garden-room.jpg",
+     "width": 768,
+     "height": 512,
+     "duration": 8.0
+    },
+    {
+     "id": "liquid-metal-chamber",
+     "title": "Liquid Metal Chamber",
+     "src": "media/videos/panoramic/liquid-metal-chamber.mp4",
+     "poster": "media/posters/panoramic/liquid-metal-chamber.jpg",
+     "width": 768,
+     "height": 512,
+     "duration": 8.0
+    },
+    {
+     "id": "minimalist-bedroom",
+     "title": "Minimalist Bedroom",
+     "src": "media/videos/panoramic/minimalist-bedroom.mp4",
+     "poster": "media/posters/panoramic/minimalist-bedroom.jpg",
+     "width": 768,
+     "height": 512,
+     "duration": 4.33
+    },
+    {
+     "id": "molten-glass-artist-studio-trajectory-1",
+     "title": "Molten Glass Artist Studio",
+     "src": "media/videos/panoramic/molten-glass-artist-studio-trajectory-1.mp4",
+     "poster": "media/posters/panoramic/molten-glass-artist-studio-trajectory-1.jpg",
+     "width": 768,
+     "height": 512,
+     "duration": 8.0
+    },
+    {
+     "id": "small-tiny-art-corner-studio",
+     "title": "Small Tiny Art Corner Studio",
+     "src": "media/videos/panoramic/small-tiny-art-corner-studio.mp4",
+     "poster": "media/posters/panoramic/small-tiny-art-corner-studio.jpg",
+     "width": 768,
+     "height": 512,
+     "duration": 8.0
+    },
+    {
+     "id": "tropical-beach-hut",
+     "title": "Tropical Beach Hut",
+     "src": "media/videos/panoramic/tropical-beach-hut.mp4",
+     "poster": "media/posters/panoramic/tropical-beach-hut.jpg",
+     "width": 768,
+     "height": 512,
+     "duration": 8.0
+    },
+    {
+     "id": "volcanic-forge-sanctuary",
+     "title": "Volcanic Forge Sanctuary",
+     "src": "media/videos/panoramic/volcanic-forge-sanctuary.mp4",
+     "poster": "media/posters/panoramic/volcanic-forge-sanctuary.jpg",
+     "width": 768,
+     "height": 512,
+     "duration": 6.33
+    },
+    {
+     "id": "abandoned-subway-platform",
+     "title": "Abandoned Subway Platform",
+     "src": "media/videos/panoramic/abandoned-subway-platform.mp4",
+     "poster": "media/posters/panoramic/abandoned-subway-platform.jpg",
+     "width": 768,
+     "height": 512,
+     "duration": 8.0
+    }
+   ]
+  },
+  {
+   "id": "progressive",
+   "nav": "Composition",
+   "layout": "tabs",
+   "kicker": "Progressive Scene Composition",
+   "title": "Growing a Scene, Object by Object",
+   "description": "Scene-conditioned population: each new object is placed into the room as it is now, with every object added before.",
+   "items": [
+    {
+     "id": "architect-home-office",
+     "title": "Architect Home Office",
+     "src": "media/videos/progressive/architect-home-office.mp4",
+     "poster": "media/posters/progressive/architect-home-office.jpg",
+     "width": 1280,
+     "height": 720,
+     "duration": 61.4
+    },
+    {
+     "id": "garage-workshop",
+     "title": "Garage Workshop",
+     "src": "media/videos/progressive/garage-workshop.mp4",
+     "poster": "media/posters/progressive/garage-workshop.jpg",
+     "width": 1280,
+     "height": 720,
+     "duration": 84.33
+    },
+    {
+     "id": "retro-seventies-living-room",
+     "title": "Retro Seventies Living Room",
+     "src": "media/videos/progressive/retro-seventies-living-room.mp4",
+     "poster": "media/posters/progressive/retro-seventies-living-room.jpg",
+     "width": 1280,
+     "height": 720,
+     "duration": 90.07
+    }
+   ]
+  },
+  {
+   "id": "populated",
+   "nav": "Populated Scenes",
+   "layout": "grid",
+   "columns": 2,
+   "kicker": "Populated 3D Scenes",
+   "title": "Exploring Populated Scenes",
+   "description": "Each populated 3D scene is explored along several walks, shown together with the 360° view from the source camera and an oblique top view.",
+   "items": [
+    {
+     "id": "architect-home-office",
+     "title": "Architect Home Office",
+     "src": "media/videos/populated/architect-home-office.mp4",
+     "poster": "media/posters/populated/architect-home-office.jpg",
+     "width": 1280,
+     "height": 720,
+     "duration": 15.0
+    },
+    {
+     "id": "blacksmith-forge",
+     "title": "Blacksmith Forge",
+     "src": "media/videos/populated/blacksmith-forge.mp4",
+     "poster": "media/posters/populated/blacksmith-forge.jpg",
+     "width": 1280,
+     "height": 720,
+     "duration": 15.0
+    },
+    {
+     "id": "ice-hotel-room",
+     "title": "Ice Hotel Room",
+     "src": "media/videos/populated/ice-hotel-room.mp4",
+     "poster": "media/posters/populated/ice-hotel-room.jpg",
+     "width": 1280,
+     "height": 720,
+     "duration": 15.0
+    },
+    {
+     "id": "museum-gallery-hall",
+     "title": "Museum Gallery Hall",
+     "src": "media/videos/populated/museum-gallery-hall.mp4",
+     "poster": "media/posters/populated/museum-gallery-hall.jpg",
+     "width": 1280,
+     "height": 720,
+     "duration": 15.0
+    },
+    {
+     "id": "red-rock-canyon-loft",
+     "title": "Red Rock Canyon Loft",
+     "src": "media/videos/populated/red-rock-canyon-loft.mp4",
+     "poster": "media/posters/populated/red-rock-canyon-loft.jpg",
+     "width": 1280,
+     "height": 720,
+     "duration": 15.0
+    },
+    {
+     "id": "retro-seventies-living-room",
+     "title": "Retro Seventies Living Room",
+     "src": "media/videos/populated/retro-seventies-living-room.mp4",
+     "poster": "media/posters/populated/retro-seventies-living-room.jpg",
+     "width": 1280,
+     "height": 720,
+     "duration": 15.0
+    },
+    {
+     "id": "white-scandinavian-bedroom",
+     "title": "White Scandinavian Bedroom",
+     "src": "media/videos/populated/white-scandinavian-bedroom.mp4",
+     "poster": "media/posters/populated/white-scandinavian-bedroom.jpg",
+     "width": 1280,
+     "height": 720,
+     "duration": 15.0
+    }
+   ]
+  },
+  {
+   "id": "variations",
+   "nav": "Variations",
+   "layout": "grid",
+   "columns": 2,
+   "kicker": "Scene Variations",
+   "title": "One Generated Room, Many Versions",
+   "description": "The same room with different objects, and the similar objects with a different look.",
+   "items": [
+    {
+     "id": "baby-nursery",
+     "title": "Baby Nursery",
+     "src": "media/videos/variations/baby-nursery.mp4",
+     "poster": "media/posters/variations/baby-nursery.jpg",
+     "width": 1920,
+     "height": 1080,
+     "duration": 36.0
+    },
+    {
+     "id": "basement-den",
+     "title": "Basement Den",
+     "src": "media/videos/variations/basement-den.mp4",
+     "poster": "media/posters/variations/basement-den.jpg",
+     "width": 1280,
+     "height": 720,
+     "duration": 36.0
+    },
+    {
+     "id": "bauhaus-gallery",
+     "title": "Bauhaus Gallery",
+     "src": "media/videos/variations/bauhaus-gallery.mp4",
+     "poster": "media/posters/variations/bauhaus-gallery.jpg",
+     "width": 1280,
+     "height": 720,
+     "duration": 36.0
+    },
+    {
+     "id": "cozy-attic-room",
+     "title": "Cozy Attic Room",
+     "src": "media/videos/variations/cozy-attic-room.mp4",
+     "poster": "media/posters/variations/cozy-attic-room.jpg",
+     "width": 1280,
+     "height": 720,
+     "duration": 35.1
+    },
+    {
+     "id": "garage-workshop",
+     "title": "Garage Workshop",
+     "src": "media/videos/variations/garage-workshop.mp4",
+     "poster": "media/posters/variations/garage-workshop.jpg",
+     "width": 1280,
+     "height": 720,
+     "duration": 36.0
+    },
+    {
+     "id": "garden-patio",
+     "title": "Garden Patio",
+     "src": "media/videos/variations/garden-patio.mp4",
+     "poster": "media/posters/variations/garden-patio.jpg",
+     "width": 1280,
+     "height": 720,
+     "duration": 36.0
+    },
+    {
+     "id": "open-kitchen-dining",
+     "title": "Open Kitchen Dining",
+     "src": "media/videos/variations/open-kitchen-dining.mp4",
+     "poster": "media/posters/variations/open-kitchen-dining.jpg",
+     "width": 1280,
+     "height": 720,
+     "duration": 36.0
+    },
+    {
+     "id": "retro-seventies-living-room",
+     "title": "Retro Seventies Living Room",
+     "src": "media/videos/variations/retro-seventies-living-room.mp4",
+     "poster": "media/posters/variations/retro-seventies-living-room.jpg",
+     "width": 1280,
+     "height": 720,
+     "duration": 36.0
+    },
+    {
+     "id": "small-winter-garden",
+     "title": "Small Winter Garden",
+     "src": "media/videos/variations/small-winter-garden.mp4",
+     "poster": "media/posters/variations/small-winter-garden.jpg",
+     "width": 1280,
+     "height": 720,
+     "duration": 36.0
+    }
+   ]
+  },
+  {
+   "id": "navigation",
+   "nav": "Trajectories",
+   "layout": "groups",
+   "columns": 2,
+   "kicker": "Novel-View Rendering",
+   "title": "One Scene, Many Trajectories",
+   "description": "Each generated 3D scene rendered along multiple camera trajectories.",
+   "items": [
+    {
+     "id": "castle-hall-trajectory-1",
+     "title": "Castle Hall",
+     "subtitle": "Trajectory 1",
+     "group": "Castle Hall",
+     "src": "media/videos/navigation/castle-hall-trajectory-1.mp4",
+     "poster": "media/posters/navigation/castle-hall-trajectory-1.jpg",
+     "width": 768,
+     "height": 512,
+     "duration": 8.0
+    },
+    {
+     "id": "castle-hall-trajectory-2",
+     "title": "Castle Hall",
+     "subtitle": "Trajectory 2",
+     "group": "Castle Hall",
+     "src": "media/videos/navigation/castle-hall-trajectory-2.mp4",
+     "poster": "media/posters/navigation/castle-hall-trajectory-2.jpg",
+     "width": 768,
+     "height": 512,
+     "duration": 8.0
+    },
+    {
+     "id": "castle-hall-trajectory-3",
+     "title": "Castle Hall",
+     "subtitle": "Trajectory 3",
+     "group": "Castle Hall",
+     "src": "media/videos/navigation/castle-hall-trajectory-3.mp4",
+     "poster": "media/posters/navigation/castle-hall-trajectory-3.jpg",
+     "width": 768,
+     "height": 512,
+     "duration": 8.0
+    },
+    {
+     "id": "castle-hall-trajectory-4",
+     "title": "Castle Hall",
+     "subtitle": "Trajectory 4 (populated)",
+     "group": "Castle Hall",
+     "src": "media/videos/navigation/castle-hall-trajectory-4.mp4",
+     "poster": "media/posters/navigation/castle-hall-trajectory-4.jpg",
+     "width": 768,
+     "height": 512,
+     "duration": 8.0
+    },
+    {
+     "id": "dragon-fossil-museum-trajectory-2",
+     "title": "Dragon Fossil Museum",
+     "subtitle": "Trajectory 1",
+     "group": "Dragon Fossil Museum",
+     "src": "media/videos/navigation/dragon-fossil-museum-trajectory-2.mp4",
+     "poster": "media/posters/navigation/dragon-fossil-museum-trajectory-2.jpg",
+     "width": 768,
+     "height": 512,
+     "duration": 8.0
+    },
+    {
+     "id": "dragon-fossil-museum-trajectory-3",
+     "title": "Dragon Fossil Museum",
+     "subtitle": "Trajectory 2",
+     "group": "Dragon Fossil Museum",
+     "src": "media/videos/navigation/dragon-fossil-museum-trajectory-3.mp4",
+     "poster": "media/posters/navigation/dragon-fossil-museum-trajectory-3.jpg",
+     "width": 768,
+     "height": 512,
+     "duration": 8.0
+    },
+    {
+     "id": "dragon-fossil-museum-trajectory-6",
+     "title": "Dragon Fossil Museum",
+     "subtitle": "Trajectory 3",
+     "group": "Dragon Fossil Museum",
+     "src": "media/videos/navigation/dragon-fossil-museum-trajectory-6.mp4",
+     "poster": "media/posters/navigation/dragon-fossil-museum-trajectory-6.jpg",
+     "width": 768,
+     "height": 512,
+     "duration": 8.0
+    },
+    {
+     "id": "dragon-fossil-museum-trajectory-7",
+     "title": "Dragon Fossil Museum",
+     "subtitle": "Trajectory 4",
+     "group": "Dragon Fossil Museum",
+     "src": "media/videos/navigation/dragon-fossil-museum-trajectory-7.mp4",
+     "poster": "media/posters/navigation/dragon-fossil-museum-trajectory-7.jpg",
+     "width": 768,
+     "height": 512,
+     "duration": 8.0
+    },
+    {
+     "id": "coral-palace-bedroom-trajectory-1",
+     "title": "Coral Palace Bedroom",
+     "subtitle": "Trajectory 1",
+     "group": "Coral Palace Bedroom",
+     "src": "media/videos/navigation/coral-palace-bedroom-trajectory-1.mp4",
+     "poster": "media/posters/navigation/coral-palace-bedroom-trajectory-1.jpg",
+     "width": 768,
+     "height": 512,
+     "duration": 8.0
+    },
+    {
+     "id": "coral-palace-bedroom-trajectory-2",
+     "title": "Coral Palace Bedroom",
+     "subtitle": "Trajectory 2",
+     "group": "Coral Palace Bedroom",
+     "src": "media/videos/navigation/coral-palace-bedroom-trajectory-2.mp4",
+     "poster": "media/posters/navigation/coral-palace-bedroom-trajectory-2.jpg",
+     "width": 768,
+     "height": 512,
+     "duration": 8.0
+    },
+    {
+     "id": "coral-palace-bedroom-trajectory-3",
+     "title": "Coral Palace Bedroom",
+     "subtitle": "Trajectory 3 (populated)",
+     "group": "Coral Palace Bedroom",
+     "src": "media/videos/navigation/coral-palace-bedroom-trajectory-3.mp4",
+     "poster": "media/posters/navigation/coral-palace-bedroom-trajectory-3.jpg",
+     "width": 768,
+     "height": 512,
+     "duration": 8.0
+    },
+    {
+     "id": "coral-palace-bedroom-trajectory-5",
+     "title": "Coral Palace Bedroom",
+     "subtitle": "Trajectory 4",
+     "group": "Coral Palace Bedroom",
+     "src": "media/videos/navigation/coral-palace-bedroom-trajectory-5.mp4",
+     "poster": "media/posters/navigation/coral-palace-bedroom-trajectory-5.jpg",
+     "width": 1024,
+     "height": 576,
+     "duration": 8.0
+    },
+    {
+     "id": "floating-island-garden-trajectory-1",
+     "title": "Floating Island Garden",
+     "subtitle": "Trajectory 1",
+     "group": "Floating Island Garden",
+     "src": "media/videos/navigation/floating-island-garden-trajectory-1.mp4",
+     "poster": "media/posters/navigation/floating-island-garden-trajectory-1.jpg",
+     "width": 1024,
+     "height": 576,
+     "duration": 8.0
+    },
+    {
+     "id": "floating-island-garden-trajectory-2",
+     "title": "Floating Island Garden",
+     "subtitle": "Trajectory 2",
+     "group": "Floating Island Garden",
+     "src": "media/videos/navigation/floating-island-garden-trajectory-2.mp4",
+     "poster": "media/posters/navigation/floating-island-garden-trajectory-2.jpg",
+     "width": 1024,
+     "height": 576,
+     "duration": 8.0
+    },
+    {
+     "id": "floating-island-garden-trajectory-3",
+     "title": "Floating Island Garden",
+     "subtitle": "Trajectory 3",
+     "group": "Floating Island Garden",
+     "src": "media/videos/navigation/floating-island-garden-trajectory-3.mp4",
+     "poster": "media/posters/navigation/floating-island-garden-trajectory-3.jpg",
+     "width": 1024,
+     "height": 576,
+     "duration": 8.0
+    },
+    {
+     "id": "floating-island-garden-trajectory-4",
+     "title": "Floating Island Garden",
+     "subtitle": "Trajectory 4",
+     "group": "Floating Island Garden",
+     "src": "media/videos/navigation/floating-island-garden-trajectory-4.mp4",
+     "poster": "media/posters/navigation/floating-island-garden-trajectory-4.jpg",
+     "width": 1024,
+     "height": 576,
+     "duration": 8.0
+    },
+    {
+     "id": "bubblegum-room-trajectory-1",
+     "title": "Bubblegum Room",
+     "subtitle": "Trajectory 1",
+     "group": "Bubblegum Room",
+     "src": "media/videos/navigation/bubblegum-room-trajectory-1.mp4",
+     "poster": "media/posters/navigation/bubblegum-room-trajectory-1.jpg",
+     "width": 768,
+     "height": 512,
+     "duration": 8.0
+    },
+    {
+     "id": "bubblegum-room-trajectory-2",
+     "title": "Bubblegum Room",
+     "subtitle": "Trajectory 2",
+     "group": "Bubblegum Room",
+     "src": "media/videos/navigation/bubblegum-room-trajectory-2.mp4",
+     "poster": "media/posters/navigation/bubblegum-room-trajectory-2.jpg",
+     "width": 768,
+     "height": 512,
+     "duration": 8.0
+    },
+    {
+     "id": "bubblegum-room-trajectory-3",
+     "title": "Bubblegum Room",
+     "subtitle": "Trajectory 3",
+     "group": "Bubblegum Room",
+     "src": "media/videos/navigation/bubblegum-room-trajectory-3.mp4",
+     "poster": "media/posters/navigation/bubblegum-room-trajectory-3.jpg",
+     "width": 768,
+     "height": 512,
+     "duration": 8.0,
+     "hidden": true
+    },
+    {
+     "id": "bubblegum-room-trajectory-4",
+     "title": "Bubblegum Room",
+     "subtitle": "Trajectory 3",
+     "group": "Bubblegum Room",
+     "src": "media/videos/navigation/bubblegum-room-trajectory-4.mp4",
+     "poster": "media/posters/navigation/bubblegum-room-trajectory-4.jpg",
+     "width": 768,
+     "height": 512,
+     "duration": 8.0
+    },
+    {
+     "id": "bubblegum-room-trajectory-5",
+     "title": "Bubblegum Room",
+     "subtitle": "Trajectory 4",
+     "group": "Bubblegum Room",
+     "src": "media/videos/navigation/bubblegum-room-trajectory-5.mp4",
+     "poster": "media/posters/navigation/bubblegum-room-trajectory-5.jpg",
+     "width": 768,
+     "height": 512,
+     "duration": 8.0
+    },
+    {
+     "id": "neon-cyber-shrine-trajectory-1",
+     "title": "Neon Cyber Shrine",
+     "subtitle": "Trajectory 1 (populated)",
+     "group": "Neon Cyber Shrine",
+     "src": "media/videos/navigation/neon-cyber-shrine-trajectory-1.mp4",
+     "poster": "media/posters/navigation/neon-cyber-shrine-trajectory-1.jpg",
+     "width": 768,
+     "height": 512,
+     "duration": 8.0
+    },
+    {
+     "id": "neon-cyber-shrine-trajectory-2",
+     "title": "Neon Cyber Shrine",
+     "subtitle": "Trajectory 2",
+     "group": "Neon Cyber Shrine",
+     "src": "media/videos/navigation/neon-cyber-shrine-trajectory-2.mp4",
+     "poster": "media/posters/navigation/neon-cyber-shrine-trajectory-2.jpg",
+     "width": 1024,
+     "height": 576,
+     "duration": 8.0
+    },
+    {
+     "id": "neon-cyber-shrine-trajectory-3",
+     "title": "Neon Cyber Shrine",
+     "subtitle": "Trajectory 3 (populated)",
+     "group": "Neon Cyber Shrine",
+     "src": "media/videos/navigation/neon-cyber-shrine-trajectory-3.mp4",
+     "poster": "media/posters/navigation/neon-cyber-shrine-trajectory-3.jpg",
+     "width": 768,
+     "height": 512,
+     "duration": 8.0
+    },
+    {
+     "id": "neon-cyber-shrine-trajectory-4",
+     "title": "Neon Cyber Shrine",
+     "subtitle": "Trajectory 4",
+     "group": "Neon Cyber Shrine",
+     "src": "media/videos/navigation/neon-cyber-shrine-trajectory-4.mp4",
+     "poster": "media/posters/navigation/neon-cyber-shrine-trajectory-4.jpg",
+     "width": 1024,
+     "height": 576,
+     "duration": 8.0
+    }
+   ]
+  }
+ ]
+}

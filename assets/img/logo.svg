@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="PanoGrow">
+  <rect width="64" height="64" rx="15" fill="#0b1220"/>
+  <g fill="none" stroke-linecap="round" stroke-width="5.2">
+    <path d="M22.5 46a9.5 9.5 0 0 1 19 0" stroke="#f5a524"/>
+    <path d="M14.5 46a17.5 17.5 0 0 1 35 0" stroke="#3ba7f5"/>
+    <path d="M6.8 46a25.2 25.2 0 0 1 50.4 0" stroke="#f2647e" opacity=".95"/>
+  </g>
+  <circle cx="32" cy="46" r="3.6" fill="#fff"/>
+</svg>
