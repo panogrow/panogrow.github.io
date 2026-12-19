@@ -204,7 +204,7 @@
       video.loop = items.length === 1 || reduceMotion;
       stage.append(media);
 
-      const thumbs = el("ul", { class: "thumbs", role: "tablist", "aria-label": `${section.title}: choose a video`, style: `--n:${Math.min(items.length, 4)}` });
+      const thumbs = el("ul", { class: "thumbs", role: "tablist", "aria-label": `${section.title}: choose a video`, style: `--n:${Math.min(items.length, 5)}` });
       const buttons = items.map((it, i) => {
         const b = el("button", { type: "button", class: "thumb", role: "tab", "aria-selected": i === 0 ? "true" : "false", "aria-label": label(it) }, [
           el("span", { class: "thumb-img" }, [lazyImg(it.poster), el("span", { class: "thumb-progress" })]),
@@ -262,6 +262,7 @@
     },
 
     // Items grouped by `group`: pill per group, grid of that group's videos.
+    // Moves on to the next group once every video on screen has played through.
     groups(section, body) {
       const items = visible(section.items);
       const groups = [];
@@ -273,13 +274,32 @@
       const picker = el("div", { class: "picker", role: "tablist", "aria-label": `${section.title}: choose a scene` });
       const gridWrap = el("div", { role: "tabpanel" });
       let current = [];
+      let active = 0;
+      const auto = groups.length > 1 && !reduceMotion;
+      function advance(ev) {
+        const states = current.map((v) => ({ v, st: Player.entries.get(v) }));
+        if (!states.some(({ v }) => v === ev.target)) return; // video of a group that was already replaced
+        // stay on this group while a video is paused by the visitor or a control in the grid has keyboard focus
+        if (states.some(({ st }) => st.userPaused) || gridWrap.querySelector(":focus-visible")) {
+          if (ev.target.ended) Player.update(ev.target); // keep looping meanwhile
+          return;
+        }
+        const onScreen = states.filter(({ st }) => st.inView);
+        if (onScreen.length && onScreen.every(({ v }) => v.ended)) show((active + 1) % groups.length);
+      }
       function show(gi) {
+        active = gi;
         current.forEach((v) => Player.unregister(v));
         const g = groups[gi];
         const grid = el("div", { class: "grid", style: `--cols:${section.columns || 2}` });
         g.items.forEach((it, i) => grid.append(createCard(it, section, g.items, i)));
         gridWrap.replaceChildren(grid);
         current = [...grid.querySelectorAll("video")];
+        if (auto) current.forEach((v) => {
+          v.loop = false;
+          v.addEventListener("ended", advance);
+          v.addEventListener("pause", advance); // a video scrolled out of view no longer holds the group
+        });
         pills.forEach((p, j) => p.setAttribute("aria-selected", j === gi ? "true" : "false"));
       }
       const pills = groups.map((g, gi) => {

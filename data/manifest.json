@@ -48,6 +48,16 @@
      "height": 720,
      "duration": 36.0,
      "tag": "Scene Variations"
+    },
+    {
+     "id": "castle-hall-combined",
+     "title": "Castle Hall",
+     "src": "media/videos/navigation/castle-hall-combined.mp4",
+     "poster": "media/posters/navigation/castle-hall-combined.jpg",
+     "width": 1920,
+     "height": 1080,
+     "duration": 8.0,
+     "tag": "One Scene, Many Trajectories"
     }
    ]
   },
@@ -63,11 +73,11 @@
     {
      "id": "alien-botanical-lab-trajectory-1",
      "title": "Alien Botanical Lab",
-     "src": "media/videos/panoramic/alien-botanical-lab-trajectory-1.mp4",
+     "src": "media/videos/panoramic/alien-botanical-lab-trajectory-1.mp4?v=2",
      "poster": "media/posters/panoramic/alien-botanical-lab-trajectory-1.jpg",
      "width": 768,
      "height": 512,
-     "duration": 8.0
+     "duration": 7.03
     },
     {
      "id": "aurora-ice-palace-trajectory-1",
